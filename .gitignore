@@ -1,0 +1,26 @@
+# Visual Studio 共通
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ビルド成果物
+bin/
+obj/
+Debug/
+Release/
+
+# ログ・一時ファイル
+*.log
+logs/
+
+# DuckDB ファイル（環境依存のため公開しない）
+*.duckdb
+
+# OS系
+Thumbs.db
+ehthumbs.db
+.DS_Store
+
+
